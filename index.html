@@ -3,191 +3,468 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RobotIA — Asistentes Virtuales con Inteligencia Artificial</title>
+<title>Asistente de voz con IA para tu negocio | RobotIA</title>
+<meta name="description" content="Asistente de voz con inteligencia artificial: atiende llamadas y consultas de tus clientes 24/7, agenda, modifica y cancela citas automáticamente. Planes desde 199 € al mes.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1e3a8a">
+<link rel="icon" href="img/logo01.png">
+
+<!-- Open Graph / redes sociales -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="RobotIA">
+<meta property="og:title" content="Asistente de voz con IA que atiende a tus clientes 24/7">
+<meta property="og:description" content="Responde llamadas, agenda y gestiona citas automáticamente. Pruébalo ahora.">
+<meta property="og:image" content="img/anuncio_meta.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@400..700&family=Edu+QLD+Hand:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Handlee&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+CA+Guides&family=Saira:ital,wght@0,100..900;1,100..900&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/index.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "RobotIA",
+  "email": "info@robotia.com",
+  "telephone": "+34912345678",
+  "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Asistente de voz con inteligencia artificial para negocios",
+  "description": "Asistente de voz con IA que atiende llamadas y consultas 24/7, y gestiona citas (crear, modificar y cancelar).",
+  "provider": { "@type": "Organization", "name": "RobotIA" },
+  "areaServed": "ES",
+  "offers": [
+    { "@type": "Offer", "name": "Plan Básico", "price": "199", "priceCurrency": "EUR", "description": "1.238 min/mes, 20 llamadas simultáneas. Precio sin IVA." },
+    { "@type": "Offer", "name": "Plan Estándar", "price": "499", "priceCurrency": "EUR", "description": "3.738 min/mes, 30 llamadas simultáneas. Precio sin IVA." },
+    { "@type": "Offer", "name": "Plan Business", "price": "1499", "priceCurrency": "EUR", "description": "12.375 min/mes, 40 llamadas simultáneas. Precio sin IVA." }
+  ]
+}
+</script>
 </head>
 <body>
 
-<nav>
-  <div class="inner">
-    <div class="logo"><a href="#"><img src="img/logo01.png" alt="RobotIA" style="height:53px;width:auto;display:block;margin-top:-90px;margin-left:-400px"></a></div>
-    <div>
-      <a href="#ventajas-titulo" class="nav-link">Ventajas</a>
-      <a href="#features" class="nav-link">Características</a>
-      <a href="#how" class="nav-link">Cómo funciona</a>
-      <a href="#precios" class="nav-link">Precios</a>
-      <a href="#contacto" class="nav-link">Contacto</a>
-      <a href="#demo" class="nav-link">Demo</a>
-    </div>
+<!-- NAVEGACIÓN -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#inicio" class="nav-logo" aria-label="RobotIA, inicio"><img src="img/logo01.png" alt="RobotIA" width="150" height="52"></a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <nav class="nav-links" id="nav-links" aria-label="Principal">
+      <a href="#beneficios">Beneficios</a>
+      <a href="#como">Cómo funciona</a>
+      <a href="#demo">Demo</a>
+      <a href="#precios">Precios</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
+    </nav>
   </div>
-</nav>
+</header>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-top">
-      <div class="badge">Asistente Virtual IA · Activo 24/7</div>
-      <h1>Tu negocio atendido<br><span class="grad">las 24 horas, sin descanso</span></h1>
-    </div>
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
     <div class="hero-text">
-      <p>Asistentes virtuales con inteligencia artificial que responden a tus clientes, agendan citas y gestionan tu agenda automáticamente.<br>Más ventas, menos trabajo manual.</p>
-      <div class="hero-cta">
-        <a href="#contacto" class="btn btn-primary">Solicitar información</a>
-        <a href="#demo" class="btn btn-primary">Ver demo en vivo</a>
+      <span class="badge">Asistente de voz con IA · Activo 24/7</span>
+      <h1>Un asistente de voz que atiende a tus clientes <span class="grad">las 24 horas y agenda sus citas</span></h1>
+      <p class="hero-lead">Responde llamadas y consultas al instante, y crea, modifica o cancela citas automáticamente. Más clientes atendidos, menos trabajo manual.</p>
+      <div class="hero-ctas">
+        <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
+        <a href="#demo" class="btn btn-ghost">Ver demo</a>
       </div>
+      <p class="hint">👉 <strong>Pruébalo ya:</strong> pulsa el asistente de voz que aparece en la esquina inferior derecha y háblale como lo haría un cliente.</p>
     </div>
-    <div class="hero-img">
-      <img src="img/anuncio_meta.png" alt="Asistente virtual con inteligencia artificial" style="margin-bottom:20px">
-    </div>
-
-    <div class="hero-visual" id="demo" style="scroll-margin-top:200px">
-      <div class="demo-layout" style="justify-content:center">
-        <div class="demo-side">
-          <a href="https://youtu.be/uhcpmWenLJA?si=x6d7G1BsPqzP7fU7&t=297" target="_blank" rel="noopener" class="btn btn-primary demo-btn-out">Ver demo real en youtube</a>
-        </div>
-      </div>
+    <div class="hero-media">
+      <img src="img/anuncio_meta.png" alt="Asistente virtual con inteligencia artificial atendiendo a clientes" width="960" height="960" fetchpriority="high">
     </div>
   </div>
 </section>
 
-<section id="ventajas" style="background:var(--bg2);padding:40px 0;scroll-margin-top:100px">
-  <div class="container" style="max-width:1200px">
-    <div class="anuncio-wrap">
-      <img src="img/agente_voz.png" alt="Anuncio" class="anuncio-img">
-    </div>
-      <h2 id="ventajas-titulo" style="background:linear-gradient(135deg,#1e3a8a,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(26px,3.5vw,38px);letter-spacing:-1px;margin-bottom:24px;font-family:'Saira',sans-serif;text-align:center;scroll-margin-top:100px">Ventajas para tu Negocio</h2>
-      <div class="ventajas-grid">
-        <img src="img/ventaja_01.png" alt="Ventaja 1">
-        <img src="img/ventaja_02.png" alt="Ventaja 2">
-        <img src="img/ventaja_03.png" alt="Ventaja 3">
-        <img src="img/ventaja_04.png" alt="Ventaja 4">
-        <img src="img/ventaja_05.png" alt="Ventaja 5">
-        <img src="img/ventaja_06.png" alt="Ventaja 6">
-        <img src="img/ventaja_07.png" alt="Ventaja 7">
-        <img src="img/ventaja_08.png" alt="Ventaja 8">
-      </div>
-      <div style="text-align:center;margin-top:40px">
-        <img src="img/ventaja_09.png" alt="Ventaja 9" style="max-width:100%;height:auto;display:inline-block;margin-bottom:20px">
-      </div>
-      <div style="text-align:center">
-        <img src="img/ventaja_10.png" alt="Ventaja 10" style="max-width:100%;height:auto;display:inline-block">
-      </div>
-    </div>
+<!-- CIFRAS DE CONFIANZA -->
+<div class="trust">
+  <div class="container trust-grid">
+    <div><strong>24/7</strong><span>atención sin pausas</span></div>
+    <div><strong>20–40</strong><span>llamadas simultáneas según plan</span></div>
+    <div><strong>&lt; 24 h</strong><span>para recibir respuesta comercial</span></div>
+    <div><strong>0 €</strong><span>instalación con permanencia de 1 año</span></div>
   </div>
-</section>
+</div>
 
-<section id="features" style="scroll-margin-top:80px">
+<!-- PROBLEMA -->
+<section class="alt">
   <div class="container">
-    <div class="section-title">
+    <div class="section-head">
+      <span class="eyebrow">El problema</span>
+      <h2>¿Cuántos clientes pierdes sin darte cuenta?</h2>
+      <p>Cada llamada sin contestar es una venta que puede acabar en la competencia.</p>
+    </div>
+    <div class="cards3">
+      <article class="box">
+        <div class="ico" aria-hidden="true">📞</div>
+        <h3>Llamadas sin contestar</h3>
+        <p>Mientras atiendes a un cliente, el siguiente cuelga y llama a otra empresa.</p>
+      </article>
+      <article class="box">
+        <div class="ico" aria-hidden="true">🕒</div>
+        <h3>Fuera de horario</h3>
+        <p>Muchos clientes buscan servicio por la noche o en fin de semana. Y tu negocio está cerrado.</p>
+      </article>
+      <article class="box">
+        <div class="ico" aria-hidden="true">🗓️</div>
+        <h3>Citas que se pierden</h3>
+        <p>Agendar a mano consume tiempo y provoca errores, dobles reservas y ausencias.</p>
+      </article>
+    </div>
+    <p class="solution">RobotIA responde, agenda y gestiona por ti, a cualquier hora.</p>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section id="beneficios">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Beneficios</span>
+      <h2>Ventajas para tu negocio</h2>
+      <p>Todo lo que tu asistente de voz hace por ti, resumido en imágenes.</p>
+    </div>
+    <div class="img-grid">
+      <img src="img/ventaja_01.png" alt="Ventaja 1: atiende clientes las 24 horas, nunca pierdas oportunidades mientras duermes o estás ocupado" loading="lazy">
+      <img src="img/ventaja_02.png" alt="Ventaja 2 para tu negocio" loading="lazy">
+      <img src="img/ventaja_03.png" alt="Ventaja 3 para tu negocio" loading="lazy">
+      <img src="img/ventaja_04.png" alt="Ventaja 4 para tu negocio" loading="lazy">
+      <img src="img/ventaja_05.png" alt="Ventaja 5 para tu negocio" loading="lazy">
+      <img src="img/ventaja_06.png" alt="Ventaja 6 para tu negocio" loading="lazy">
+      <img src="img/ventaja_07.png" alt="Ventaja 7 para tu negocio" loading="lazy">
+      <img src="img/ventaja_08.png" alt="Ventaja 8 para tu negocio" loading="lazy">
+    </div>
+    <div class="img-wide">
+      <img src="img/ventaja_09.png" alt="Ventaja 9 para tu negocio" loading="lazy">
+    </div>
+    <div class="img-wide">
+      <img src="img/ventaja_10.png" alt="Ventaja 10 para tu negocio" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- CARACTERÍSTICAS -->
+<section class="alt" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Características</span>
       <h2>Todo lo que tu negocio necesita</h2>
-      <p>Un asistente virtual inteligente que trabaja por ti, las 24 horas del día, los 7 días de la semana.</p>
+      <p>Un asistente inteligente que trabaja por ti las 24 horas del día, los 7 días de la semana.</p>
     </div>
-    <div class="features">
-      <div class="card"><div class="icon">💬</div><h3>Respuestas instantáneas</h3><p>Responde preguntas sobre tu negocio, productos y servicios en segundos, con lenguaje natural.</p></div>
-      <div class="card"><div class="icon">📅</div><h3>Agenda automática</h3><p>Agenda citas sin intervención humana, sincronizado con tu calendario en tiempo real.</p></div>
-      <div class="card"><div class="icon">✏️</div><h3 style="font-size:16px">Crear, modificar y cancelar con seguridad avanzada</h3><p>Tus clientes pueden crear, cambiar o eliminar sus citas de forma segura, con verificación de identidad para evitar alteraciones no autorizadas.</p></div>
-      <div class="card"><div class="icon">📊</div><h3>Analítica</h3><p>Métricas de conversaciones, citas y satisfacción en un panel intuitivo.</p></div>
-    </div>
-    <div class="stats">
-      <div class="stat"><div class="num">24/7</div><div class="lab">Disponibilidad</div></div>
-      <div class="stat"><div class="num">-70%</div><div class="lab">Tiempo en gestión</div></div>
-      <div class="stat"><div class="num">+40%</div><div class="lab">Citas confirmadas</div></div>
-      <div class="stat"><div class="num">98%</div><div class="lab">Satisfacción</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="how" style="padding-top:10px;scroll-margin-top:100px">
-  <div class="container">
-    <div class="section-title">
-      <h2>Cómo funciona</h2>
-      <p>En cuatro pasos tu asistente virtual está listo para atender clientes.</p>
-    </div>
-    <div class="how">
-      <div class="step"><h3>Conectamos tu negocio</h3><p>Integramos con tu web, calendario y canales de comunicación.</p></div>
-      <div class="step"><h3>Entrenamos la IA</h3><p>Cargamos la información de tu negocio: productos, servicios, horarios y FAQ.</p></div>
-      <div class="step"><h3>Activamos 24/7</h3><p>El asistente empieza a atender y agendar citas automáticamente.</p></div>
-      <div class="step"><h3>Optimizamos</h3><p>Analítica y mejoras continuas para maximizar conversiones.</p></div>
+    <div class="cards4">
+      <article class="box">
+        <div class="ico" aria-hidden="true">💬</div>
+        <h3>Respuestas instantáneas</h3>
+        <p>Contesta dudas sobre tu negocio, productos y servicios en segundos, con lenguaje natural.</p>
+      </article>
+      <article class="box">
+        <div class="ico" aria-hidden="true">📅</div>
+        <h3>Agenda automática</h3>
+        <p>Reserva citas sin intervención humana, sincronizadas con tu calendario en tiempo real.</p>
+      </article>
+      <article class="box">
+        <div class="ico" aria-hidden="true">🔐</div>
+        <h3>Crear, modificar y cancelar con seguridad</h3>
+        <p>Tus clientes gestionan sus citas con verificación de identidad, evitando cambios no autorizados.</p>
+      </article>
+      <article class="box">
+        <div class="ico" aria-hidden="true">📊</div>
+        <h3>Analítica clara</h3>
+        <p>Métricas de conversaciones, citas y satisfacción en un panel intuitivo.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="contact" style="padding-top:10px;scroll-margin-top:80px">
+<!-- DEMO -->
+<section id="demo">
   <div class="container">
-    <div class="section-title">
-      <h2 id="precios" style="scroll-margin-top:80px">Precios</h2>
-      <p style="color:var(--muted);font-size:14px;margin-top:8px">Estos precios no incluyen IVA.</p>
+    <div class="section-head">
+      <span class="eyebrow">Demo</span>
+      <h2>Mira cómo funciona en tiempo real</h2>
+      <p>Vídeo de demostración real y, además, puedes hablar con el asistente ahora mismo.</p>
     </div>
-    <div class="info-boxes">
-      <div class="info-box">
-        <img src="img/agente_voz.png" alt="Agente voz" class="agente-voz-img">
-        <div class="plan">
-          <h3>PLAN BASICO</h3>
-          <p>Instalacion: 199€ (pago unico). <br>GRATIS si contratas una permanencia de 1 año</p>
-          <p>199€/mes</p>
-          <p>1238 min/mes</p>
-          <p>20 llamadas simultaneas</p>
-          <p>Minutos extra 0.08€/min</p>
-        </div>
-      </div>
-      <div class="info-box">
-        <img src="img/agente_voz.png" alt="Agente voz" class="agente-voz-img">
-        <div class="plan">
-          <h3>PLAN ESTANDAR</h3>
-          <p>Instalacion: 199€ (pago unico). <br>GRATIS si contratas una permanencia de 1 año</p>
-          <p>499€/mes</p>
-          <p>3738 min/mes</p>
-          <p>30 llamadas simultaneas</p>
-          <p>Minutos extra 0.08€/min</p>
-        </div>
-      </div>
-      <div class="info-box">
-        <img src="img/agente_voz.png" alt="Agente voz" class="agente-voz-img">
-        <div class="plan">
-          <h3>PLAN BUSINESS</h3>
-          <p>Instalacion: 199€ (pago unico). <br>GRATIS si contratas una permanencia de 1 año</p>
-          <p>1499€/mes</p>
-          <p>12375 min/mes</p>
-          <p>40 llamadas simultaneas</p>
-          <p>Minutos extra 0.08€/min</p>
-        </div>
-      </div>
+    <img src="img/agente_voz.png" alt="Agente de voz de RobotIA" class="demo-img" loading="lazy">
+    <div class="demo-cta">
+      <a href="https://youtu.be/uhcpmWenLJA?si=x6d7G1BsPqzP7fU7&amp;t=297" target="_blank" rel="noopener" class="btn btn-primary">Ver demo completa en YouTube</a>
     </div>
-    <div class="section-title">
-       <h2 id="contacto" style="scroll-margin-top:80px">Solicita más información</h2>
-      <p>Déjanos tus datos y te contactamos en menos de 24 horas.</p>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="alt" id="como">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>Listo para atender clientes en 4 pasos</h2>
+      <p>Nosotros nos encargamos de la configuración. Tú solo nos das la información de tu negocio.</p>
     </div>
-    <div class="form-wrap">
-      <form onsubmit="event.preventDefault();alert('¡Gracias! Te contactaremos en menos de 24 horas.');">
+    <ol class="steps">
+      <li class="step"><h3>Conectamos tu negocio</h3><p>Integramos tu web, tu calendario y tus canales de comunicación.</p></li>
+      <li class="step"><h3>Entrenamos la IA</h3><p>Cargamos la información de tu negocio: productos, servicios, horarios y preguntas frecuentes.</p></li>
+      <li class="step"><h3>Activamos 24/7</h3><p>El asistente empieza a atender y agendar citas automáticamente.</p></li>
+      <li class="step"><h3>Optimizamos</h3><p>Analizamos los resultados y mejoramos el asistente de forma continua para convertir más.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section id="precios">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Precios</span>
+      <h2>Elige el plan que hace crecer tu negocio</h2>
+      <p>Sin sorpresas: precio mensual fijo, con minutos incluidos y extras a precio cerrado.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Básico</h3>
+        <p class="desc">Ideal para empezar a automatizar la atención.</p>
+        <div class="price"><strong>199 €</strong><span>/mes + IVA</span></div>
+        <p class="setup">Instalación: 199 € (pago único), <strong>gratis con permanencia de 1 año</strong></p>
+        <ul>
+          <li>1.238 minutos al mes</li>
+          <li>20 llamadas simultáneas</li>
+          <li>Minutos extra a 0,08 €/min</li>
+        </ul>
+        <a href="#contacto" class="btn btn-ghost btn-block" data-plan="Básico">Elegir Básico</a>
+      </article>
+
+      <article class="plan featured">
+        <span class="flag">★ El más elegido</span>
+        <h3>Estándar</h3>
+        <p class="desc">Para negocios con mucho volumen de llamadas.</p>
+        <div class="price"><strong>499 €</strong><span>/mes + IVA</span></div>
+        <p class="setup">Instalación: 199 € (pago único), <strong>gratis con permanencia de 1 año</strong></p>
+        <ul>
+          <li>3.738 minutos al mes</li>
+          <li>30 llamadas simultáneas</li>
+          <li>Minutos extra a 0,08 €/min</li>
+        </ul>
+        <a href="#contacto" class="btn btn-primary btn-block" data-plan="Estándar">Elegir Estándar</a>
+      </article>
+
+      <article class="plan">
+        <h3>Business</h3>
+        <p class="desc">Para equipos y negocios de alto volumen.</p>
+        <div class="price"><strong>1.499 €</strong><span>/mes + IVA</span></div>
+        <p class="setup">Instalación: 199 € (pago único), <strong>gratis con permanencia de 1 año</strong></p>
+        <ul>
+          <li>12.375 minutos al mes</li>
+          <li>40 llamadas simultáneas</li>
+          <li>Minutos extra a 0,08 €/min</li>
+        </ul>
+        <a href="#contacto" class="btn btn-ghost btn-block" data-plan="Business">Elegir Business</a>
+      </article>
+    </div>
+    <p class="plans-note">Estos precios no incluyen IVA ¿Dudas sobre qué plan necesitas? Escríbenos y te asesoramos.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Resolvemos tus dudas</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>¿Los precios incluyen IVA?</summary>
+        <p>No. A todos los precios se les añade el IVA vigente.</p>
+      </details>
+      <details>
+        <summary>¿Qué incluye la instalación?</summary>
+        <p>La conexión con tu web, tu calendario y tus canales de comunicación, y la carga de la información de tu negocio (productos, servicios, horarios y preguntas frecuentes).</p>
+      </details>
+      <details>
+        <summary>¿Qué es la permanencia y qué ventaja tiene?</summary>
+        <p>Si contratas una permanencia de 1 año, la instalación de 199 € es gratuita. Sin permanencia, la instalación tiene un coste único de 199 €.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa si supero los minutos de mi plan?</summary>
+        <p>Los minutos extra se facturan a 0,08 € por minuto.</p>
+      </details>
+      <details>
+        <summary>¿Puedo empezar con una demo antes de contratar?</summary>
+        <p>Sí. Puedes hablar con el asistente desde esta misma página y ver un vídeo de demostración real. Si quieres una demo personalizada para tu sector, pídela en el formulario.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container contact-wrap">
+    <div class="contact-info">
+      <span class="eyebrow">Empieza hoy</span>
+      <h2>Pide tu asistente de voz</h2>
+      <p class="contact-lead">Déjanos tus datos y te contactamos en menos de 24 horas para preparar una propuesta a medida.</p>
+      <ul class="checks">
+        <li>Atención 24/7 sin llamadas perdidas</li>
+        <li>Citas agendadas, modificadas y canceladas automáticamente</li>
+        <li>Instalación gratis con permanencia de 1 año</li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/34677347408?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente%20de%20voz" target="_blank" rel="noopener">
+        <img src="img/logo_wasap.png" alt="" width="24" height="24" aria-hidden="true"> Escríbenos por WhatsApp
+      </a>
+      <img class="contact-img" src="img/agente_voz.png" alt="Agente de voz de RobotIA, tu asistente virtual 24/7" loading="lazy">
+    </div>
+
+    <div class="form-card">
+      <form id="lead-form" novalidate>
         <div class="form-grid">
-          <div class="field"><label>Nombre y apellidos</label><input type="text" placeholder="Juan García" required></div>
-          <div class="field"><label>Empresa</label><input type="text" placeholder="Tu empresa S.L." required></div>
-          <div class="field"><label>Teléfono</label><input type="tel" placeholder="+34 600 000 000" required></div>
-          <div class="field"><label>Email</label><input type="email" placeholder="tu@email.com" required></div>
+          <div class="field"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" placeholder="Juan García" autocomplete="name" required></div>
+          <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" placeholder="Tu empresa S.L." autocomplete="organization" required></div>
+          <div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="+34 600 000 000" autocomplete="tel" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required></div>
+          <div class="field full">
+            <label for="plan">Plan de interés</label>
+            <select id="plan" name="plan">
+              <option value="Estándar">Estándar (el más elegido)</option>
+              <option value="Básico">Básico</option>
+              <option value="Business">Business</option>
+              <option value="Aún no lo sé">Aún no lo sé, quiero asesoramiento</option>
+            </select>
+          </div>
         </div>
-        <button class="btn btn-primary submit" type="submit">Enviar solicitud</button>
+        <label class="check"><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos para recibir información comercial.</span></label>
+        <button class="btn btn-primary btn-block" type="submit">Quiero mas informacion sin compromiso</button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer>
-  <div class="container">
-    <div class="inner">
-<div class="logo"><a href="#" style="text-decoration:none;color:inherit;font-size:inherit">Robot<span>IA</span></a></div>
-      <div class="contact">
-        <span>📞 +34 912 345 678</span>
-        <span>✉️ info@robotia.com</span>
-        <span>📍 Madrid, España</span>
-      </div>
-      <div>© 2026 RobotIA. Todos los derechos reservados.</div>
+  <div class="container footer-inner">
+    <img src="img/logo01.png" alt="RobotIA" width="120" height="42">
+    <div class="contact">
+      <a href="tel:+34912345678">📞 +34 912 345 678</a>
+      <a href="mailto:info@robotia.com">✉️ info@robotia.com</a>
+      <span>📍 Madrid, España</span>
+    </div>
+    <div class="legal">
+      <a href="#">Aviso legal</a>
+      <a href="#">Privacidad</a>
+      <a href="#">Cookies</a>
+      <span>© 2026 RobotIA. Todos los derechos reservados.</span>
     </div>
   </div>
 </footer>
-<!-- AGENTE DE VOZ -->
-<elevenlabs-convai agent-id="agent_4801m71946f5eagb4kamh2mxskvs"></elevenlabs-convai><script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+
+<!-- Barra de acción fija en móvil -->
+<div class="mobile-bar">
+  <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
+  <a href="https://wa.me/34677347408" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+  // Endpoint para recibir los leads (p. ej. Formspree, Web3Forms o tu propio backend).
+  // Si se deja vacío, el formulario abre el correo del visitante con los datos ya escritos.
+  const LEAD_ENDPOINT = "";
+
+  // Menú móvil
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.getElementById('nav-links');
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.textContent = '☰';
+  }));
+
+  // Botones de plan preseleccionan el plan en el formulario
+  document.querySelectorAll('[data-plan]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.getElementById('plan').value = btn.dataset.plan;
+    });
+  });
+
+  // Envío del formulario
+  const form = document.getElementById('lead-form');
+  const msg = document.getElementById('form-msg');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    const data = Object.fromEntries(new FormData(form));
+    const btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+
+    try {
+      if (LEAD_ENDPOINT) {
+        const r = await fetch(LEAD_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+      } else {
+        const body = Object.entries(data).map(([k, v]) => k + ': ' + v).join('\n');
+        window.location.href = 'mailto:info@robotia.com?subject=' +
+          encodeURIComponent('Solicitud de información - RobotIA') +
+          '&body=' + encodeURIComponent(body);
+      }
+      msg.textContent = '¡Gracias! Te contactaremos en menos de 24 horas.';
+      msg.className = 'form-msg show';
+      form.reset();
+    } catch (err) {
+      msg.textContent = 'No hemos podido enviar la solicitud. Escríbenos por WhatsApp y lo resolvemos al momento.';
+      msg.className = 'form-msg show error';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  // Scroll suave y consistente para todos los anclajes internos (escritorio y móvil)
+  const nav = document.querySelector('.nav');
+  const headerHeight = 20;
+
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const href = link.getAttribute('href');
+    if (href === '#' || href === '#!') return;
+    const target = document.querySelector(href);
+    if (!target) return;
+
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const rect = target.getBoundingClientRect();
+      const offset = rect.top + window.pageYOffset - headerHeight;
+      window.scrollTo({ top: offset, behavior: 'smooth' });
+
+      // Cerrar menú móvil si está abierto
+      const links = document.getElementById('nav-links');
+      const toggle = document.querySelector('.nav-toggle');
+      if (links && toggle) {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = '☰';
+      }
+    });
+  });
+</script>
+
+<!-- AGENTE DE VOZ (demo en vivo) -->
+<elevenlabs-convai agent-id="agent_4801m71946f5eagb4kamh2mxskvs"></elevenlabs-convai>
+<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
 </body>
 </html>
