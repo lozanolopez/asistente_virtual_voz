@@ -235,9 +235,9 @@
         <ul>
           <li>1.238 minutos al mes</li>
           <li>20 llamadas simultáneas</li>
-          <li>Minutos extra a 0,08 €/min</li>
+          <li>Minutos extra a 0.15 €/min</li>
         </ul>
-        <a href="#contacto" class="btn btn-ghost btn-block" data-plan="Básico">Elegir Básico</a>
+        <a href="#contacto" class="btn btn-ghost btn-block" data-plan="Básico">Plan Básico</a>
       </article>
 
       <article class="plan featured">
@@ -249,9 +249,9 @@
         <ul>
           <li>3.738 minutos al mes</li>
           <li>30 llamadas simultáneas</li>
-          <li>Minutos extra a 0,08 €/min</li>
+          <li>Minutos extra a 0.15 €/min</li>
         </ul>
-        <a href="#contacto" class="btn btn-primary btn-block" data-plan="Estándar">Elegir Estándar</a>
+        <a href="#contacto" class="btn btn-primary btn-block" data-plan="Estándar">Plan Estándar</a>
       </article>
 
       <article class="plan">
@@ -262,9 +262,9 @@
         <ul>
           <li>12.375 minutos al mes</li>
           <li>40 llamadas simultáneas</li>
-          <li>Minutos extra a 0,08 €/min</li>
+          <li>Minutos extra a 0.15 €/min</li>
         </ul>
-        <a href="#contacto" class="btn btn-ghost btn-block" data-plan="Business">Elegir Business</a>
+        <a href="#contacto" class="btn btn-ghost btn-block" data-plan="Business">Plan Business</a>
       </article>
     </div>
     <p class="plans-note">Estos precios no incluyen IVA ¿Dudas sobre qué plan necesitas? Escríbenos y te asesoramos.</p>
@@ -279,7 +279,7 @@
       <h2>Resolvemos tus dudas</h2>
     </div>
     <div class="faq">
-      <details open>
+      <details>
         <summary>¿Los precios incluyen IVA?</summary>
         <p>No. A todos los precios se les añade el IVA vigente.</p>
       </details>
@@ -293,11 +293,15 @@
       </details>
       <details>
         <summary>¿Qué pasa si supero los minutos de mi plan?</summary>
-        <p>Los minutos extra se facturan a 0,08 € por minuto.</p>
+        <p>Los minutos extra se facturan a 0.15 € por minuto.</p>
       </details>
       <details>
         <summary>¿Puedo empezar con una demo antes de contratar?</summary>
         <p>Sí. Puedes hablar con el asistente desde esta misma página y ver un vídeo de demostración real. Si quieres una demo personalizada para tu sector, pídela en el formulario.</p>
+      </details>
+      <details>
+        <summary>¿Qué tipo de soporte técnico incluyen?</summary>
+        <p>Dispones de soporte técnico en horario comercial para cualquier duda o incidencia. Cualquier cambio o incidencia será respondida y resuelta en un plazo máximo de 24 horas.</p>
       </details>
     </div>
   </div>
@@ -306,42 +310,46 @@
 <!-- CONTACTO -->
 <section id="contacto">
   <div class="container contact-wrap">
-    <div class="contact-info">
-      <span class="eyebrow">Empieza hoy</span>
-      <h2>Pide tu asistente de voz</h2>
+    <div class="contact-title">
+      <h2>Solicita mas informacion sin compromiso</h2>
       <p class="contact-lead">Déjanos tus datos y te contactamos en menos de 24 horas para preparar una propuesta a medida.</p>
-      <ul class="checks">
-        <li>Atención 24/7 sin llamadas perdidas</li>
-        <li>Citas agendadas, modificadas y canceladas automáticamente</li>
-        <li>Instalación gratis con permanencia de 1 año</li>
-      </ul>
-      <a class="btn btn-wa" href="https://wa.me/34677347408?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20asistente%20de%20voz" target="_blank" rel="noopener">
-        <img src="img/logo_wasap.png" alt="" width="24" height="24" aria-hidden="true"> Escríbenos por WhatsApp
-      </a>
-      <img class="contact-img" src="img/agente_voz.png" alt="Agente de voz de RobotIA, tu asistente virtual 24/7" loading="lazy">
     </div>
+    <div class="contact-columns">
+      <div class="contact-info">
+        <span class="eyebrow">Empieza hoy</span>
+        <ul class="checks">
+          <li>Atención 24/7 sin llamadas perdidas</li>
+          <li>Citas agendadas, modificadas y canceladas automáticamente</li>
+          <li>Instalación gratis con permanencia de 1 año</li>
+        </ul>
+        <img class="contact-img" src="img/agente_voz.png" alt="Agente de voz de RobotIA, tu asistente virtual 24/7" loading="lazy">
+        <a class="btn btn-wa btn-wa-center" href="https://wa.me/34677347408" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+          <img src="img/logo_wasap.png" alt="" width="24" height="24" aria-hidden="true"> Escríbenos por WhatsApp
+        </a>
+      </div>
 
-    <div class="form-card">
-      <form id="lead-form" novalidate>
-        <div class="form-grid">
-          <div class="field"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" placeholder="Juan García" autocomplete="name" required></div>
-          <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" placeholder="Tu empresa S.L." autocomplete="organization" required></div>
-          <div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="+34 600 000 000" autocomplete="tel" required></div>
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required></div>
-          <div class="field full">
-            <label for="plan">Plan de interés</label>
-            <select id="plan" name="plan">
-              <option value="Estándar">Estándar (el más elegido)</option>
-              <option value="Básico">Básico</option>
-              <option value="Business">Business</option>
-              <option value="Aún no lo sé">Aún no lo sé, quiero asesoramiento</option>
-            </select>
+      <div class="form-card">
+        <form id="lead-form" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" placeholder="Juan García" autocomplete="name" required></div>
+            <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" placeholder="Tu empresa S.L." autocomplete="organization" required></div>
+            <div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="+34 600 000 000" autocomplete="tel" required></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="tu@email.com" autocomplete="email" required></div>
+            <div class="field full">
+              <label for="plan">Plan de interés</label>
+              <select id="plan" name="plan">
+                <option value="Estándar">Estándar (el más elegido)</option>
+                <option value="Básico">Básico</option>
+                <option value="Business">Business</option>
+                <option value="Aún no lo sé">Aún no lo sé, quiero asesoramiento</option>
+              </select>
+            </div>
           </div>
-        </div>
-        <label class="check"><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos para recibir información comercial.</span></label>
-        <button class="btn btn-primary btn-block" type="submit">Quiero mas informacion sin compromiso</button>
-        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
-      </form>
+          <label class="check"><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="#">política de privacidad</a> y el tratamiento de mis datos para recibir información comercial.</span></label>
+          <div class="form-btn"><button class="btn btn-primary" type="submit">ENVIAR</button></div>
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </div>
   </div>
 </section>
@@ -436,31 +444,43 @@
   });
 
   // Scroll suave y consistente para todos los anclajes internos (escritorio y móvil)
-  const nav = document.querySelector('.nav');
   const headerHeight = 20;
 
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    const href = link.getAttribute('href');
-    if (href === '#' || href === '#!') return;
-    const target = document.querySelector(href);
-    if (!target) return;
+  const initScrollLinks = () => {
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === '#' || href === '#!') return;
+      const target = document.querySelector(href);
+      if (!target) return;
 
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const rect = target.getBoundingClientRect();
-      const offset = rect.top + window.pageYOffset - headerHeight;
-      window.scrollTo({ top: offset, behavior: 'smooth' });
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        let offsetTop = 0;
+        let el = target;
+        while (el) {
+          offsetTop += el.offsetTop;
+          el = el.offsetParent;
+        }
+        const offset = offsetTop - headerHeight;
+        window.scrollTo({ top: offset, behavior: 'smooth' });
 
-      // Cerrar menú móvil si está abierto
-      const links = document.getElementById('nav-links');
-      const toggle = document.querySelector('.nav-toggle');
-      if (links && toggle) {
-        links.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.textContent = '☰';
-      }
+        // Cerrar menú móvil si está abierto
+        const links = document.getElementById('nav-links');
+        const toggle = document.querySelector('.nav-toggle');
+        if (links && toggle) {
+          links.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.textContent = '☰';
+        }
+      });
     });
-  });
+  };
+
+  if (document.readyState === 'loading') {
+    window.addEventListener('load', initScrollLinks);
+  } else {
+    initScrollLinks();
+  }
 </script>
 
 <!-- AGENTE DE VOZ (demo en vivo) -->
