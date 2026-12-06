@@ -382,7 +382,7 @@
 <script>
   // Endpoint para recibir los leads (p. ej. Formspree, Web3Forms o tu propio backend).
   // Si se deja vacío, el formulario abre el correo del visitante con los datos ya escritos.
-  const LEAD_ENDPOINT = "";
+  const LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbzSu-_XIxXbTE274_32yJVzLyQrsaAAHrtbJ4uIF3ctcdj0_w1PuPp5X0QyFDN4njsB6w/exec";
 
   // Menú móvil
   const toggle = document.querySelector('.nav-toggle');
@@ -420,12 +420,12 @@
 
     try {
       if (LEAD_ENDPOINT) {
-        const r = await fetch(LEAD_ENDPOINT, {
+        await fetch(LEAD_ENDPOINT, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify(data)
         });
-        if (!r.ok) throw new Error('HTTP ' + r.status);
       } else {
         const body = Object.entries(data).map(([k, v]) => k + ': ' + v).join('\n');
         window.location.href = 'mailto:info@robotia.com?subject=' +
