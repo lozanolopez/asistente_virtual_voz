@@ -76,7 +76,7 @@
       <h1>Un asistente de voz que atiende a tus clientes <span class="grad">las 24 horas y agenda sus citas</span></h1>
       <p class="hero-lead">Responde llamadas y consultas al instante, y crea, modifica o cancela citas automáticamente. Más clientes atendidos, menos trabajo manual.</p>
       <div class="hero-ctas">
-        <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
+        <a href="#formulario" class="btn btn-primary">Pedir presupuesto</a>
         <a href="#demo" class="btn btn-ghost">Ver demo</a>
       </div>
       <p class="hint">👉 <strong>Pruébalo ya:</strong> pulsa el asistente de voz que aparece en la esquina inferior derecha y háblale como lo haría un cliente.</p>
@@ -328,7 +328,7 @@
         </a>
       </div>
 
-      <div class="form-card">
+      <div class="form-card" id="formulario">
         <form id="lead-form" novalidate>
           <div class="form-grid">
             <div class="field"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" placeholder="Juan García" autocomplete="name" required></div>
@@ -374,10 +374,10 @@
 </footer>
 
 <!-- Barra de acción fija en móvil -->
-<div class="mobile-bar">
-  <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
-  <a href="https://wa.me/34677347408" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
-</div>
+  <div class="mobile-bar">
+    <a href="#formulario" class="btn btn-primary">Pedir presupuesto</a>
+    <a href="https://wa.me/34677347408" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
 
 <script>
   // Endpoint para recibir los leads (p. ej. Formspree, Web3Forms o tu propio backend).
@@ -444,7 +444,7 @@
   });
 
   // Scroll suave y consistente para todos los anclajes internos (escritorio y móvil)
-  const headerHeight = 20;
+  const headerHeight = 50;
 
   const initScrollLinks = () => {
     document.querySelectorAll('a[href^="#"]').forEach(link => {

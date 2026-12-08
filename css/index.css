@@ -22,7 +22,7 @@
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-padding-top:76px}
+html{scroll-padding-top:70px}
 body{
   font-family:'Saira',system-ui,-apple-system,'Segoe UI',sans-serif;
   font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);
@@ -316,7 +316,15 @@ footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 32px}
 }
 
 @media (max-width:900px){
-  .nav-toggle{display:block}
+  .nav-toggle{display:block; margin-left:auto}
+  .nav-inner{position:relative}
+  .nav-toggle{
+    position:static;
+    right:auto;
+    top:auto;
+    transform:none;
+    z-index:10;
+  }
   .nav-links{
     display:none;position:absolute;top:76px;left:0;right:0;
     flex-direction:column;align-items:stretch;gap:0;
@@ -359,7 +367,12 @@ footer{background:#fff;border-top:1px solid var(--line);padding:44px 0 32px}
   body{padding-bottom:84px}
   /* Sube el widget del agente de voz para que no tape la barra inferior */
   elevenlabs-convai{position:fixed;right:8px;bottom:92px;z-index:70}
-  html{scroll-padding-top:68px}
+  html{scroll-padding-top:88px}
+  /* En móvil, apilar columna de contacto y formulario uno debajo del otro */
+  .contact-columns{
+    grid-template-columns:1fr;
+    gap:clamp(24px,4vw,32px);
+  }
 }
 
 @media (prefers-reduced-motion:reduce){
