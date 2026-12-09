@@ -56,12 +56,12 @@
     <a href="#inicio" class="nav-logo" aria-label="RobotIA, inicio"><img src="img/logo01.png" alt="RobotIA" width="150" height="52"></a>
     <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
     <nav class="nav-links" id="nav-links" aria-label="Principal">
-      <a href="#beneficios">Beneficios</a>
+      <a href="#beneficios" data-offset="30">Beneficios</a>
       <a href="#como">Cómo funciona</a>
-      <a href="#demo">Demo</a>
-      <a href="#precios">Precios</a>
+      <a href="#demo" data-offset="30">Demo</a>
+      <a href="#precios" data-offset="30">Precios</a>
       <a href="#faq">FAQ</a>
-      <a href="#contacto" class="btn btn-primary">Pedir presupuesto</a>
+      <a href="#contacto" data-offset="30" class="btn btn-primary">Pedir presupuesto</a>
     </nav>
   </div>
 </header>
@@ -76,10 +76,9 @@
       <h1>Un asistente de voz que atiende a tus clientes <span class="grad">las 24 horas y agenda sus citas</span></h1>
       <p class="hero-lead">Responde llamadas y consultas al instante, y crea, modifica o cancela citas automáticamente. Más clientes atendidos, menos trabajo manual.</p>
       <div class="hero-ctas">
-        <a href="#formulario" class="btn btn-primary">Pedir presupuesto</a>
+        <a href="#formulario" data-offset="30" class="btn btn-primary">Pedir presupuesto</a>
         <a href="#demo" class="btn btn-ghost">Ver demo</a>
       </div>
-      <p class="hint">👉 <strong>Pruébalo ya:</strong> pulsa el asistente de voz que aparece en la esquina inferior derecha y háblale como lo haría un cliente.</p>
     </div>
     <div class="hero-media">
       <img src="img/anuncio_meta.png" alt="Asistente virtual con inteligencia artificial atendiendo a clientes" width="960" height="960" fetchpriority="high">
@@ -192,7 +191,7 @@
     <div class="section-head">
       <span class="eyebrow">Demo</span>
       <h2>Mira cómo funciona en tiempo real</h2>
-      <p>Vídeo de demostración real y, además, puedes hablar con el asistente ahora mismo.</p>
+      <p>Ve el asistente funcionando y comprueba como responde dudas, informa sobre tu negocio y gestiona citas de tus clientes de forma totalmente autónoma.</p>
     </div>
     <img src="img/agente_voz.png" alt="Agente de voz de RobotIA" class="demo-img" loading="lazy">
     <div class="demo-cta">
@@ -296,10 +295,6 @@
         <p>Los minutos extra se facturan a 0.15 € por minuto.</p>
       </details>
       <details>
-        <summary>¿Puedo empezar con una demo antes de contratar?</summary>
-        <p>Sí. Puedes hablar con el asistente desde esta misma página y ver un vídeo de demostración real. Si quieres una demo personalizada para tu sector, pídela en el formulario.</p>
-      </details>
-      <details>
         <summary>¿Qué tipo de soporte técnico incluyen?</summary>
         <p>Dispones de soporte técnico en horario comercial para cualquier duda o incidencia. Cualquier cambio o incidencia será respondida y resuelta en un plazo máximo de 24 horas.</p>
       </details>
@@ -365,9 +360,9 @@
       <span>📍 Madrid, España</span>
     </div>
     <div class="legal">
-      <a href="#">Aviso legal</a>
-      <a href="#">Privacidad</a>
-      <a href="#">Cookies</a>
+      <a href="aviso_legal.html">Aviso legal</a>
+      <a href="privacidad.html">Privacidad</a>
+      <a href="cookies.html">Cookies</a>
       <span>© 2026 RobotIA. Todos los derechos reservados.</span>
     </div>
   </div>
@@ -375,7 +370,7 @@
 
 <!-- Barra de acción fija en móvil -->
   <div class="mobile-bar">
-    <a href="#formulario" class="btn btn-primary">Pedir presupuesto</a>
+    <a href="#formulario" data-offset="30" class="btn btn-primary">Pedir presupuesto</a>
     <a href="https://wa.me/34677347408" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
   </div>
 
@@ -461,7 +456,8 @@
           offsetTop += el.offsetTop;
           el = el.offsetParent;
         }
-        const offset = offsetTop - headerHeight;
+        const linkOffset = parseInt(link.dataset.offset) || 0;
+        const offset = offsetTop - headerHeight + linkOffset;
         window.scrollTo({ top: offset, behavior: 'smooth' });
 
         // Cerrar menú móvil si está abierto
