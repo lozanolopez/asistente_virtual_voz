@@ -364,10 +364,25 @@
       <a href="privacidad.html">Privacidad</a>
       <a href="cookies.html">Cookies</a>
       <span>© 2026 RobotIA. Todos los derechos reservados.</span>
-      <!-- CONTADOR WEB -->
-      <!-- Clave: C8 / 4ebc4f079fc5f604d984080e -->
-      <span id="tp-hits" class="contador-web">0</span>
-      <script>fetch("https://toolspivot.com/website-hit-counter/json?uid=C8").then(r=>r.json()).then(d=>{if(d.ok)document.getElementById("tp-hits").textContent=d.views.toLocaleString();});</script>
+      <!-- ============================================================
+         CONTADOR DE VISITAS
+         ============================================================
+         Servicio: Abacus (https://abacus.jasoncameron.dev)
+         Endpoint: GET https://abacus.jasoncameron.dev/hit/robotia-pyme/visitas-web
+         Suma +1 en cada recarga de página (incluido F5), sin filtrar visitas repetidas.
+         Admin key (guárdala, solo se muestra una vez):
+         5ede8091-76d1-43ea-aa3f-3e102e776579
+         Para resetear el contador a 0:
+         POST https://abacus.jasoncameron.dev/reset/robotia-pyme/visitas-web
+         Authorization: Bearer 5ede8091-76d1-43ea-aa3f-3e102e776579
+         ============================================================ -->
+      <span id="contador-visitas" class="contador-web">0</span>
+      <script>
+        fetch("https://abacus.jasoncameron.dev/hit/robotia-pyme/visitas-web")
+          .then(r => r.json())
+          .then(d => { document.getElementById("contador-visitas").textContent = d.value.toLocaleString(); })
+          .catch(() => {});
+      </script>
     </div>
   </div>
 </footer>
